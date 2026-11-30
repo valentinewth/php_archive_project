@@ -1,0 +1,61 @@
+ * { box-sizing: border-box; }
+
+body {
+    background: #f4f8f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.box {
+    width: 600px;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+    font-size: 36px;
+    color: #000000;
+}
+
+label {
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #000000;
+}
+
+input, select {
+    display: block;
+    width: 75%;
+    padding: 15px;
+    margin: 10px auto;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background: white;
+}
+
+button {
+    display: block;
+    width: 50%;
+    padding: 20px;
+    margin: 30px auto 0px;
+    background: #1a365d;
+    color: white;
+    font-size: 18px;
+}
+
+p {
+    text-align: center;
+}
+
+#cancelButton {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #1a365d;
+    text-decoration: none;
+}
